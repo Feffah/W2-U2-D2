@@ -14,8 +14,9 @@ body {
 
 .button-box {
   position: fixed;
-  top: 50%;
+  top: 60%;
   right: 0;
+  z-index: 1000;
 }
 
 .button-box .button {
@@ -71,6 +72,16 @@ header {
   header {
     padding: 1em;
   }
+
+  .button-box {
+    height: 100%;
+    top: 0;
+  }
+
+  .arrow-button {
+    position: absolute;
+    bottom: 0;
+  }
 }
 
 @media screen and (max-width: 1199px) {
@@ -80,6 +91,17 @@ header {
 }
 
 @media screen and (min-width: 1200px) {
+
+  .button-box {
+    height: 100%;
+    top: 0;
+  }
+
+  .arrow-button {
+    position: absolute;
+    bottom: 0;
+  }
+
   header {
     text-align: left;
   }
@@ -142,7 +164,11 @@ main {
   main {
     padding: 2em;
   }
+
+
 }
+
+
 
 section {
   background-color: #e3e3e3;
